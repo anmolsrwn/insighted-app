@@ -1,0 +1,77 @@
+{
+  "random_forest": {
+    "model": "Random Forest",
+    "precision": 0.8327,
+    "recall": 0.7887,
+    "f1": 0.8101,
+    "roc_auc": 0.933,
+    "confusion_matrix": [
+      [
+        556,
+        45
+      ],
+      [
+        60,
+        224
+      ]
+    ],
+    "n_features": 36,
+    "n_train_samples": 4804,
+    "n_test_samples": 885
+  },
+  "logistic_regression": {
+    "model": "Logistic Regression",
+    "precision": 0.7789,
+    "recall": 0.831,
+    "f1": 0.8041,
+    "roc_auc": 0.9259,
+    "confusion_matrix": [
+      [
+        534,
+        67
+      ],
+      [
+        48,
+        236
+      ]
+    ]
+  },
+  "feature_names": [
+    "Marital Status",
+    "Application mode",
+    "Application order",
+    "Course",
+    "Daytime/evening attendance",
+    "Previous qualification",
+    "Previous qualification (grade)",
+    "Nacionality",
+    "Mother's qualification",
+    "Father's qualification",
+    "Mother's occupation",
+    "Father's occupation",
+    "Admission grade",
+    "Displaced",
+    "Educational special needs",
+    "Debtor",
+    "Tuition fees up to date",
+    "Gender",
+    "Scholarship holder",
+    "Age at enrollment",
+    "International",
+    "Curricular units 1st sem (credited)",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (without evaluations)",
+    "Curricular units 2nd sem (credited)",
+    "Curricular units 2nd sem (enrolled)",
+    "Curricular units 2nd sem (evaluations)",
+    "Curricular units 2nd sem (approved)",
+    "Curricular units 2nd sem (grade)",
+    "Curricular units 2nd sem (without evaluations)",
+    "Unemployment rate",
+    "Inflation rate",
+    "GDP"
+  ]
+}

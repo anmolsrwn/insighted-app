@@ -1,0 +1,18 @@
+cookie:
+  expiry_days: 7
+  key: insighted_super_secret_key_2024_xK9mPq
+  name: insighted_auth
+credentials:
+  usernames:
+    admin:
+      email: admin@insighted.edu
+      name: Administrator
+      password: $2b$12$imV.Tpnqo8wzJHCU8bw7Au09nychICzvuBHUqPdSEymeltTgoy0ly
+      role: admin
+    counselor:
+      email: counselor@insighted.edu
+      name: Jane Counselor
+      password: $2b$12$2HC5dI7vtTOT3Kh9k3juwOGvwid4.tjJAG.LUWYPbhJ/iy2SX7bM.
+      role: counselor
+preauthorized:
+  emails: []
